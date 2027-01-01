@@ -1,0 +1,5 @@
+# Demo mode: no third-party dependencies (Python 3.10+ stdlib).
+# Optional, for real audio + CNN training on your own dataset:
+# numpy
+# librosa
+# tensorflow
